@@ -1,0 +1,226 @@
+.main{
+  background-color: #A3CCDA;
+  border: 0px solid #000;       /* Bordure noire */
+  border-radius: 20px;          /* Coins arrondis */
+  padding: 50px;                /* Espacement interne */
+  width: 200px;                 /* Largeur du bloc */
+  height: 400px;              /* Hauteur fixe de 200 pixels */
+  margin: 0 auto;                /* Centre horizontalement */
+  color : white ;                /* couleur du texte */
+  text-align: center;            /* alignement du texte */
+   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); /* ombre */
+}
+.zoneResultat{
+  min-height: 18px;   
+  width: 200px;
+  position: relative; 
+  bottom: 35px;
+  right:34px ;
+  background-color: #EBEBEB;
+  border: 0px solid #000;   
+  border-radius: 20px;  
+  padding: 35px;
+  color : black ;
+}
+.ClavierNumérique{
+    
+    border: 1px solid black;
+    border-radius: 20px;
+    position: relative;
+    top : 170px;
+    right: 46px;
+    height: 100px;
+    background-color: transparent;
+    width: 200px;
+    padding : 45px ;
+    display: flex;              /* active le mode flex */
+    flex-direction: column;     /* empile les boutons verticalement */
+    justify-content: center;    /* centre verticalement */
+    gap : 10px ;
+}
+.bouton0{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px;
+}
+.boutonPoint{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px;  
+}
+.boutonx10°{
+    display: flex;       /* active flexbox */
+    align-items: center; /* centre verticalement */
+    justify-content: center; /* centre horizontalement */
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px; 
+}
+.boutonAns{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px; 
+}
+.boutonEgale{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px; 
+}
+.bouton1{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px; 
+}
+.bouton2{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px;
+}
+.bouton3{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px;
+}
+.boutonPlus{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px;
+}
+.boutonMoins{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px;
+}
+.bouton4{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px;
+}
+.bouton5{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px;
+}
+.bouton6{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px;
+}
+.boutonx{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px;
+}.boutonDivision{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px;
+}.bouton7{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px;
+}.bouton8{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px;
+}.bouton9{
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px;
+}.boutonDEL{
+    display: flex;       /* active flexbox */
+    align-items: center; /* centre verticalement */
+    justify-content: center; /* centre horizontalement */
+    background-color: orangered;
+    color: white;
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px;
+}.boutonAC{
+    background-color: orangered;
+    color: white;
+    border: #000;
+    border-radius: 5px;
+    position: relative;
+    padding: 7px;
+    width: 35px;
+}.premiereLigne{
+    background-color: transparent;
+    position :relative ;
+    right: 28px;
+    padding: 3px;
+    width: 250px; 
+    display: flex;
+    justify-content: center;
+    gap: 13px;               /* Espace entre les boutons */
+    border-radius: 10px;
+}.deuxiemeLigne{
+    position: relative;
+    right: 28px;
+    padding: 3px;
+    width: 250px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 13px;               /* Espace entre les boutons */
+    background-color: transparent;
+}.troisiemeLigne{
+    position: relative;
+    right: 28px;
+    width: 250px;
+    border-radius: 10px;
+    padding: 3px;
+    display: flex;
+    justify-content: center;
+    gap: 13px;           
+    position: relative;
+    background-color: transparent;
+}.quatriemeLigne{
+    position: relative;
+    right: 28px;
+    width: 250px;
+    border-radius: 10px;
+    padding: 3px;
+    display: flex;
+    justify-content: center;
+    gap: 13px;
+    position: relative;
+    background-color: transparent;
+}
