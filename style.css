@@ -35,20 +35,13 @@
     margin: 0 auto;               /* Centre horizontalement */
 }
 .Valider{
-    cursor: pointer;             /* curseur main */
-    transition: all 0.3s ease;   /* animation fluide */
     position : relative ;
-    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1); /* ombre */
     left: 20px ;
     color : #e74c3c ;
     width : 100px ;
     border : 0px solid #000;
     border-radius : 5px ;
     padding : 3px ;
-}
-.Valider:hover{
-    box-shadow: 0 4px 8px rgba(0,0,0,0.3); /* petite ombre */
-    transform: scale(1.05);      /* effet zoom */
 }
 .boutonEntrer{
     position : relative ;
@@ -59,9 +52,6 @@
     padding : 3px ;
 }
 .boutonPartager {
-    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1); /* ombre */
-    cursor: pointer;             /* curseur main */
-    transition: all 0.3s ease;   /* animation fluide */
     position : relative ; 
     top : 30px ;
     color : #e74c3c;
@@ -70,10 +60,6 @@
     padding : 3px ;
     width : 100px ;
     bottom : 10px ;
-}
-.boutonPartager:hover{
-    box-shadow: 0 4px 8px rgba(0,0,0,0.3); /* petite ombre */
-    transform: scale(1.05);      /* effet zoom */
 }
 .zoneSaisie{
     position : relative ;
@@ -117,9 +103,6 @@
     
 }
 .boutonEnvoyer{
-    cursor: pointer;             /* curseur main */
-    transition: all 0.3s ease;   /* animation fluide */
-    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1); /* ombre */
     position : relative;
     top : 75px ;
     border : 0px;
@@ -127,10 +110,6 @@
     width : 100px;
     color : #e74c3c ;
     padding : 3px ;
-}
-.boutonEnvoyer:hover{
-    box-shadow: 0 4px 8px rgba(0,0,0,0.3); /* petite ombre */
-    transform: scale(1.05);      /* effet zoom */
 }
 .nom{
     position : relative ;

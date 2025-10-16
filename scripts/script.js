@@ -153,7 +153,7 @@ function lancerJeu(){
             afficherProposition(listeProposition[i]) 
         } 
        
-    }) 
+    })
     afficherResultat(score, i )
     // selection des boutons radios par la methode quereySelesctAll
     let boutonRadio = document.querySelectorAll(".optionSource input")
